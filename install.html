@@ -1,45 +1,4 @@
 <!DOCTYPE html>
-<html lang="he" dir="rtl">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>התקנת התוסף - כתוביות AI בעברית</title>
-    <style>
-        body { font-family: Arial, sans-serif; background: #0f172a; color: white; text-align: center; padding: 40px 20px; }
-        .card { max-width: 500px; margin: auto; background: #1e293b; padding: 30px; border-radius: 16px; box-shadow: 0 10px 25px rgba(0,0,0,0.4); }
-        h1 { color: #22c55e; }
-        .btn { display: block; width: 100%; box-sizing: border-box; padding: 15px; margin: 12px 0; border-radius: 10px; font-size: 18px; font-weight: bold; text-decoration: none; cursor: pointer; border: none; }
-        .btn-install { background: #8b5cf6; color: white; }
-        .btn-copy { background: #38bdf8; color: #0f172a; }
-        input { width: 100%; box-sizing: border-box; padding: 12px; border-radius: 8px; border: none; text-align: center; direction: ltr; margin-top: 10px; background: #0f172a; color: #cbd5e1; font-size: 14px; }
-    </style>
-</head>
-<body>
-    <div class="card">
-        <h1>🎉 התוסף מוכן להתקנה!</h1>
-        <p>בחר באחת משתי הדרכים להתקנה ב-Stremio:</p>
-        
-        <a id="installBtn" href="#" class="btn btn-install">⚡ התקן אוטומטית ב-Stremio</a>
-        
-        <button onclick="copyLink()" class="btn btn-copy">📋 העתק קישור להתקנה ידנית</button>
-        
-        <input type="text" id="addonUrl" readonly>
-    </div>
-
-    <script>
-        const domain = "stremio-hebrew" + ".onrender.com";
-        const fullUrl = "https://" + domain + "/manifest.json";
-        const stremioUrl = "stremio://" + domain + "/manifest.json";
-
-        document.getElementById("installBtn").href = stremioUrl;
-        document.getElementById("addonUrl").value = fullUrl;
-
-        function copyLink() {
-            const copyText = document.getElementById("addonUrl");
-            copyText.select();
-            navigator.clipboard.writeText(copyText.value);
-            alert("הקישור הועתק! הדבק אותו ב-Stremio תחת Addons.");
-        }
-    </script>
-</body>
-</html>
+<meta charset="UTF-8">
+<meta http-equiv="refresh" content="0; url=./">
+<a href="./">מעבר לעמוד ההתקנה</a>
