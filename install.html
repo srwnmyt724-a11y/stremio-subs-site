@@ -19,14 +19,21 @@
         <h1>🎉 התוסף מוכן להתקנה!</h1>
         <p>בחר באחת משתי הדרכים להתקנה ב-Stremio:</p>
         
-        <a href="stremio://https://onrender.com" class="btn btn-install">⚡ התקן אוטומטית ב-Stremio</a>
+        <a id="installBtn" href="#" class="btn btn-install">⚡ התקן אוטומטית ב-Stremio</a>
         
         <button onclick="copyLink()" class="btn btn-copy">📋 העתק קישור להתקנה ידנית</button>
         
-        <input type="text" id="addonUrl" value="https://onrender.com" readonly>
+        <input type="text" id="addonUrl" readonly>
     </div>
 
     <script>
+        const domain = "stremio-hebrew" + ".onrender.com";
+        const fullUrl = "https://" + domain + "/manifest.json";
+        const stremioUrl = "stremio://" + domain + "/manifest.json";
+
+        document.getElementById("installBtn").href = stremioUrl;
+        document.getElementById("addonUrl").value = fullUrl;
+
         function copyLink() {
             const copyText = document.getElementById("addonUrl");
             copyText.select();
